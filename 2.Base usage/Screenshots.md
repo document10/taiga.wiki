@@ -1,0 +1,10 @@
+# Screenshots
+![Main menu](../images/Screenshot_20230821_134521.png)  
+![Distro selection](../images/Screenshot_20230821_140434.png)  
+![GPU selection](../images/Screenshot_20230821_174700.png)  
+![DM selection](../images/Screenshot_20230821_174735.png)  
+![DE/WM selection](../images/Screenshot_20230821_194315.png)  
+![Extra tasks](../images/Screenshot_20230821_194315.png)  
+![Additional options](../images/Screenshot_20230821_194338.png)  
+![Install (1)](../images/Screenshot_20230821_194550.png)  
+![Install (2)](../images/Screenshot_20230821_194633.png)
