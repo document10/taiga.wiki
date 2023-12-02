@@ -38,6 +38,7 @@ Keep in mind that if your distro uses [PEP 668](https://peps.python.org/pep-0668
 |Shell commands|`./taiga.py`|`./taiga.py [configfile]`|
 |Python|`python taiga.py`|`python taiga.py [configfile]`|
 |Python 3|`python3 taiga.py`|`python3 taiga.py [configfile]`|
+
 Notes:
 - Replace `[configfile]` with the path to the config.
 - If you can't run the script, you may need to run `chmod u=rwx taiga.py` to give yourself the required permissions.
